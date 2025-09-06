@@ -1,6 +1,6 @@
 {
   "name": "qr-chunker",
-  "version": "0.0.0",
+  "version": "0.0.1",
   "description": "React library for chunking data into multiple QR codes",
   "main": "dist/index.js",
   "module": "dist/index.esm.js",
